@@ -35,7 +35,7 @@ in {
               HOMEPAGE_VAR_PAPERLESS_API=${config.sops.placeholder."paperless-api"}
               HOMEPAGE_VAR_FORGEJO_API=${config.sops.placeholder."forgejo-api"}
               HOMEPAGE_VAR_HOMEBOX_USER=${config.sops.placeholder."homebox-user"}
-              HOMEPAGE_VAR_HOMEBOX_PASSOWRD=${config.sops.placeholder."homebox-password"}
+              HOMEPAGE_VAR_HOMEBOX_PASSWORD=${config.sops.placeholder."homebox-password"}
             '';
           };
         };
@@ -172,7 +172,7 @@ in {
                 "Homebox" = rec {
                   icon = mkIcon "homebox";
                   href = "https://homebox.joonaskajava.com";
-                  description = "Self-hosted home server management";
+                  description = "Self-hosted home inventory management";
                   widget = {
                     type = "homebox";
                     url = href;
