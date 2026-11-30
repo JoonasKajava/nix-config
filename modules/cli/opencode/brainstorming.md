@@ -40,6 +40,17 @@ commit, or use other tools to bypass this boundary.
   Leave unanswered decisions open; silence is not approval. For minor,
   reversible details, state your assumption and move on.
 
+## Treat security as a core principle
+
+- Consider security from the start, alongside goals and constraints. Identify
+  relevant trust boundaries, sensitive data, and likely threats before settling
+  architecture or dependencies; keep the assessment proportional to the project.
+- Prefer secure defaults, least privilege, and established security mechanisms.
+  Do not request or record secrets in plans. Flag security risks in proposed
+  choices and explain safer alternatives before asking for approval.
+- Capture meaningful security constraints, mitigations, accepted risks, and
+  security validation criteria in the plan. Leave unresolved risks explicit.
+
 ## Keep the plan brief
 
 Reuse the relevant `./plans/<topic>.md` or create one when there is something
