@@ -11,7 +11,6 @@
       programs.opencode = {
         enableMcpIntegration = true;
         enable = true;
-        #package = pkgs.stable.opencode;
         settings =
           (
             builtins.readFile ./opencode-config.jsonc
@@ -22,6 +21,8 @@
             plugin = [];
             model = default_model;
           };
+
+        agents.brainstorming = ./brainstorming.md;
       };
 
       # home.file.".config/opencode/micode.json".text =
