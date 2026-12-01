@@ -740,11 +740,11 @@
     "nix-config-private": {
       "flake": false,
       "locked": {
-        "lastModified": 1795600688,
-        "narHash": "sha256-UaAft8BuwzRs8QUCx4f7xEnYAXOnnxv1gczWiUPBw7Y=",
+        "lastModified": 1796124691,
+        "narHash": "sha256-n5Q+fkqUMJobnpJE6rBbhx5giPg1WGs87UMuFi8cpAE=",
         "ref": "refs/heads/main",
-        "rev": "dbdf2e778ff6a17091e735d68e88b058fe5d414c",
-        "revCount": 203,
+        "rev": "2c7d218a396b8df7dc0dd52591cecc689dc7c2d6",
+        "revCount": 204,
         "type": "git",
         "url": "ssh://git@github.com/JoonasKajava/nix-config-private"
       },

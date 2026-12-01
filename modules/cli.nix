@@ -16,6 +16,7 @@
       git
       neovim.nvf
       ssh
+      intelli-shell
     ];
   };
 }
