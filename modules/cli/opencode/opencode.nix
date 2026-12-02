@@ -5,8 +5,8 @@
       skills
       agent-context
     ];
-    homeManager = {pkgs, ...}: let
-      default_model = "openai/gpt-6.1-sol";
+    homeManager = let
+      default_model = "openai/gpt-6.2-sol";
     in {
       programs.opencode = {
         enableMcpIntegration = true;
@@ -24,19 +24,15 @@
 
         agents.brainstorming = ./brainstorming.md;
       };
+    };
 
-      # home.file.".config/opencode/micode.json".text =
-      #   {
-      #     agents = {
-      #       commander.model = default_model;
-      #       brainstormer.model = default_model;
-      #       planner.model = default_model;
-      #       executor.model = default_model;
-      #       implementer.model = default_model;
-      #       reviewer.model = default_model;
-      #     };
-      #   }
-      #   |> builtins.toJSON;
+    desktop = {
+      includes = with den.aspects; [
+        opencode
+      ];
+      homeManager = {pkgs, ...}: {
+        home.packages = [pkgs.opencode-desktop];
+      };
     };
   };
 }

@@ -29,7 +29,7 @@
       printing
 
       zellij
-      opencode
+      opencode.desktop
 
       podman-desktop
       parsec
