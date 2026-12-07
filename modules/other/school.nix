@@ -71,7 +71,6 @@
     environment.systemPackages = with pkgs; [
       graphviz
       zoom-us
-      vscode
       rocmPackages.rocminfo
       # zotero
       typst
