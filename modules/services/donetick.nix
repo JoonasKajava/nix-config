@@ -19,7 +19,7 @@
         oci-containers = {
           containers = {
             donetick = {
-              image = "donetick/donetick:v0.1.89@sha256:cfe1875c9d04ea89b2e6a60f1a36b28c32661ff2d48c5b8e26dca265bb69d984";
+              image = "donetick/donetick:v0.1.91@sha256:2a9bc9ef5e874d74351b8711d2950bb4cd7df83ab24cf6cbab5f97b1450a5673";
               ports = ["${toString port}:2021/tcp"];
               volumes = [
                 "${homeFolder}/data:/donetick-data:rw"
