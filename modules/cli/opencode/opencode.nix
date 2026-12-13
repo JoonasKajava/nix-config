@@ -6,7 +6,7 @@
       agent-context
     ];
     homeManager = let
-      default_model = "openai/gpt-6.2-sol";
+      default_model = "openai/gpt-6.3-astra";
     in {
       programs.opencode = {
         enableMcpIntegration = true;
