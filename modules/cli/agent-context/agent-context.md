@@ -9,6 +9,13 @@
 - Only make changes to code when I explicitly ask for them with words like "change", "modify" or "create".
 - When I ask how something should be done or fixed, answer the question. DO NOT make any changes to the code.
 
+# Elevated privileges
+
+- Use `sudo -kA` only for read-only commands that require elevated privileges.
+- NEVER attempt to run a command with `sudo` that could modify files or system state, even with my approval. If you're unsure whether a command is read-only, do not run it.
+- Run each privileged command separately so I can approve it individually.
+- Never ask me to provide a password in the conversation.
+
 # Comments
 
 - Do not write comments for readable or obvious code. I will ask for comments if I need them.

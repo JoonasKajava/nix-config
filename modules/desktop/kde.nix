@@ -58,6 +58,8 @@ in {
         inputs.plasma-manager.homeModules.plasma-manager
       ];
 
+      home.sessionVariables.SUDO_ASKPASS = "${pkgs.kdePackages.ksshaskpass}/bin/ksshaskpass";
+
       programs.plasma = {
         enable = true;
         workspace = {
