@@ -12,7 +12,7 @@
     nixos = {
       virtualisation.oci-containers.containers = {
         changedetection-io = {
-          image = "dgtlmoon/changedetection.io:0.71.2@sha256:23357234e071a2a436d5e52d2b38687d29bedb724cc2376e36ab3777e524db67";
+          image = "dgtlmoon/changedetection.io:0.71.3@sha256:0f930879aec40b9b9d1d39b07136962393972c434f6b10b9e25046103c522480";
           #ports = ["${builtins.toString cfg.port}:5000/tcp"];
           volumes = [
             "${dataDir}:/datastore:rw"
