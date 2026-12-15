@@ -25,11 +25,14 @@
           '';
         };
 
-        settings.ai = {
-          enabled = true;
-          catalog.main = {
-            provider = "openai";
-            model = "chat-latest";
+        settings = {
+          check_updates = false;
+          ai = {
+            enabled = true;
+            catalog.main = {
+              provider = "openai";
+              model = "chat-latest";
+            };
           };
         };
       };
