@@ -30,6 +30,7 @@
 
       zellij
       opencode.desktop
+      codex.desktop
 
       podman-desktop
       parsec

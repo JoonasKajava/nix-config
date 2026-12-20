@@ -9,11 +9,32 @@
       programs.codex = {
         enable = true;
         enableMcpIntegration = true;
+        mutableSettings = true;
         settings = {
-          tui = {
-            vim_mode_default = true;
+          approval_policy = "on-request";
+          approvals_reviewer = "user";
+          sandbox_mode = "workspace-write";
+          marketplaces = {
+            context7-marketplace = {
+              source_type = "git";
+              source = "https://github.com/upstash/context7.git";
+            };
+
+            mattpocock = {
+              source_type = "git";
+              source = "https://github.com/mattpocock/skills.git";
+            };
           };
         };
+      };
+    };
+
+    desktop = {
+      includes = with den.aspects; [
+        codex
+      ];
+      homeManager = {pkgs, ...}: {
+        home.packages = [pkgs.chatgpt];
       };
     };
   };
