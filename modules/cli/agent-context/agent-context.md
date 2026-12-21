@@ -9,6 +9,10 @@
 - Only make changes to code when I explicitly ask for them with words like "change", "modify" or "create".
 - When I ask how something should be done or fixed, answer the question. DO NOT make any changes to the code.
 
+# Grilling skills
+
+- When using `/grilling`, `/grill-me`, or `/grill-with-docs`, ask every question through the agent's native question tool.
+
 # Elevated privileges
 
 - Use `sudo -kA` only for read-only commands that require elevated privileges.
