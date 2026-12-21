@@ -14,6 +14,7 @@
           approval_policy = "on-request";
           approvals_reviewer = "user";
           sandbox_mode = "workspace-write";
+          tui.mouse_scroll_speed = 3;
           marketplaces = {
             context7-marketplace = {
               source_type = "git";
