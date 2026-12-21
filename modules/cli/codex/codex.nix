@@ -13,6 +13,7 @@
         settings = {
           approval_policy = "on-request";
           approvals_reviewer = "user";
+          check_for_update_on_startup = false;
           sandbox_mode = "workspace-write";
           tui.mouse_scroll_speed = 3;
           marketplaces = {
