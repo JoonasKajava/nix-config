@@ -225,7 +225,7 @@
     programs.nushell.extraConfig = lib.mkIf config.programs.zellij.enable ''
       # zellij
       def start_zellij [] {
-        if 'ZELLIJ' not-in ($env | columns) {
+        if (is-terminal --stdin) and (is-terminal --stdout) and ('ZELLIJ' not-in ($env | columns)) {
           if ${lib.boolToString config.programs.zellij.attachExistingSession} {
             zellij attach -c
           } else {
