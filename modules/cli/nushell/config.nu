@@ -41,6 +41,21 @@ $env.config = {
   show_banner: false
   edit_mode: 'vi'
   buffer_editor: "nvim"
+  keybindings: ($env.config.keybindings | append [
+    {
+      modifier: control
+      keycode: char_l
+      mode: [emacs vi_normal vi_insert]
+      event: null
+    }
+    {
+      name: open_editor
+      modifier: none
+      keycode: char_v
+      mode: vi_normal
+      event: {send: openeditor}
+    }
+  ])
   cursor_shape: {
     vi_insert: line
     vi_normal: block
