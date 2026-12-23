@@ -1,6 +1,6 @@
 {inputs, ...}: {
   flake-file.inputs = {
-    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.11";
   };
 
   den.aspects.base.nixos = {
