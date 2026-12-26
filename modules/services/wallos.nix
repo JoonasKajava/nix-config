@@ -16,7 +16,7 @@ in
           oci-containers = {
             containers = {
               wallos = {
-                image = "bellamy/wallos:6.1.1@sha256:baa4217cd07cfa10730b451a70d1b6da61e5d3f947f2db33f27ee5c578d935cc";
+                image = "bellamy/wallos:6.2.1@sha256:4a1307d062877f39b741844dcd9b2ea33aaf7a9abf33590ecc0c72a186377225";
                 ports = [ "${toString port}:80/tcp" ];
                 volumes = [
                   "${homeFolder}/db:/var/www/html/db:rw"
