@@ -21,7 +21,7 @@
         oci-containers = {
           containers = {
             paperless-ai = {
-              image = "clusterzx/paperless-ai:4.10.0@sha256:1fa4bb979062cf836e1400f7657c72458443516111da45c6ec79d3daae4aaf9e";
+              image = "clusterzx/paperless-ai:4.13.2@sha256:db38d1e123eb9d7996f22314ea61cb0361405113ce6be7e0702cb960d06b08eb";
               ports = ["${toString portAi}:3000/tcp"];
               volumes = [
                 "/var/lib/paperless/paperless-ai:/app/data:rw"
