@@ -11,6 +11,10 @@
       programs.lazygit = {
         enable = true;
         settings = {
+          update = {
+            days = 0;
+            method = "never";
+          };
           gui = {
           };
           git = {
